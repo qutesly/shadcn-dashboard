@@ -6,7 +6,7 @@ import TodoList from "@/components/TodoList";
 
 export default function Home() {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 w-full">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 w-full scrollbar-hide-auto">
       <div className="bg-primary-foreground p-4 rounded-lg col-span-1 md:col-span-2">
         <AppBarChart />
       </div>
@@ -16,7 +16,7 @@ export default function Home() {
       <div className="bg-primary-foreground p-4 rounded-lg">
         <AppPieChart />
       </div>
-      <div className="bg-primary-foreground p-4 rounded-lg"><TodoList /></div>
+      <div className="bg-primary-foreground p-4 rounded-lg scrollbar-hide-auto"><TodoList /></div>
       <div className="bg-primary-foreground p-4 rounded-lg col-span-1 md:col-span-2">
         <AppAreaChart />
       </div>

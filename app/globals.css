@@ -123,3 +123,43 @@
     @apply bg-background text-foreground;
   }
 }
+
+
+
+/* Hide scrollbar by default, show on hover */
+@layer utilities {
+  .scrollbar-hide-auto {
+    overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+  }
+
+  .scrollbar-hide-auto::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .scrollbar-hide-auto::-webkit-scrollbar-thumb {
+    background-color: transparent;
+    border-radius: 9999px;
+    transition: background-color 0.3s ease;
+  }
+
+  .scrollbar-hide-auto:hover::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.4);
+  }
+
+  .scrollbar-hide-auto:hover {
+    scrollbar-color: rgba(0, 0, 0, 0.4) transparent;
+  }
+
+
+ /* .scrollbar-scroll::-webkit-scrollbar-thumb {
+    background-color: transparent;
+    transition: background-color 0.3s;
+  }
+
+  .scrolling::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.5);
+  } */
+}
+
